@@ -1,0 +1,21 @@
+# Build directories
+target/
+build/
+
+# IDE-specific files
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+

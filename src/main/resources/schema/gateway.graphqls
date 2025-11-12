@@ -1,0 +1,4 @@
+# Placeholder schema for gateway
+type Query {
+  ping: String
+}

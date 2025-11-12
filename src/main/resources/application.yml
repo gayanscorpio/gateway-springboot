@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+dgs:
+  federation:
+    gateway:
+      services:
+        - name: auth
+          url: http://localhost:8082/graphql
+        - name: shopping
+          url: http://localhost:8081/graphql
